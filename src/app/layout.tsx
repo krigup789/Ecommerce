@@ -4,7 +4,7 @@ import { ClerkProvider } from "@clerk/nextjs";
 import { Cormorant_Garamond, Instrument_Sans } from "next/font/google";
 import { Toaster } from "sonner";
 import { StoreProvider } from "@/components/providers/StoreProvider";
-import { AnnouncementBar } from "@/components/store/AnnouncementBar";
+// import { AnnouncementBar } from "@/components/store/AnnouncementBar";
 import { Header } from "@/components/store/Header";
 import { CartDrawerLazy } from "@/components/store/CartDrawerLazy";
 import { Footer } from "@/components/store/Footer";
@@ -93,7 +93,7 @@ export default async function RootLayout({
         <ClerkProvider>
           <StoreProvider>
             <WhatsAppChat />
-            <AnnouncementBar announcements={announcements} />
+            {/* <AnnouncementBar announcements={announcements} /> */}
             <Header siteName={settings.siteName} isAdmin={isAdmin} />
             <main className="flex-1">{children}</main>
             <Footer

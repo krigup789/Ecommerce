@@ -178,7 +178,7 @@ export function Header({
         </nav>
 
         {/* Right: Actions */}
-        <div className="flex items-center gap-3 sm:gap-4 text-[#0e0e10]">
+        <div className="flex items-center gap-3 sm:gap-4 px-4 text-[#0e0e10]">
           <button
             type="button"
             onClick={() => setSearchOpen((o) => !o)}

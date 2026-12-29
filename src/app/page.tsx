@@ -93,10 +93,10 @@ export default async function HomePage() {
 
   return (
     <div>
-      <script
+      {/* <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(orgJsonLd) }}
-      />
+      /> */}
 
       {/* 1. Hero Slider */}
       <HeroSlideshow banners={banners} />
